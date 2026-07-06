@@ -50,6 +50,7 @@ nav.scrolled { border-bottom-color: var(--line); }
 .nav-logo {
   font-size: 15px; font-weight: 700; color: var(--navy);
   text-decoration: none; letter-spacing: -0.02em;
+  display: flex; align-items: center; gap: 8px;
 }
 
 .nav-links {
@@ -75,7 +76,6 @@ nav.scrolled { border-bottom-color: var(--line); }
 /* HERO */
 #hero {
   padding-top: 64px;
-  min-height: 100vh;
   display: flex; flex-direction: column;
 }
 
@@ -119,16 +119,15 @@ nav.scrolled { border-bottom-color: var(--line); }
 .btn-ghost:hover svg { transform: translateY(3px); }
 
 .hero-photo-wrap {
-  flex: 1;
-  min-height: 420px;
+  width: 100%;
+  height: 460px;
   overflow: hidden;
 }
 .hero-photo-wrap img {
   width: 100%; height: 100%;
   object-fit: cover;
-  object-position: center 15%;
+  object-position: center 30%;
   display: block;
-  max-height: 580px;
 }
 
 /* DIVIDER */
@@ -395,7 +394,7 @@ footer {
 
 <!-- NAV -->
 <nav id="nav">
-  <a href="#" class="nav-logo">OriginBridge</a>
+  <a href="#" class="nav-logo"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M3 16.5C6 11 9 8.5 12 8.5C15 8.5 18 11 21 16.5" stroke="#1b2a3b" stroke-width="2" stroke-linecap="round"/><circle cx="3" cy="16.5" r="2.25" fill="#2c5282"/><circle cx="21" cy="16.5" r="2.25" fill="#2c5282"/></svg>OriginBridge</a>
   <div class="nav-links">
     <a href="#about">Who I Am</a>
     <a href="#process">How It Works</a>
