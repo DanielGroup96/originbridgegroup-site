@@ -388,13 +388,26 @@ footer {
   footer { padding: 32px 20px; }
   .footer-right { align-items: flex-start; }
 }
+
+/* --- Added: desktop hero two-column layout + logo images --- */
+#hero { display: grid; grid-template-columns: 1.05fr 0.95fr; align-items: center; gap: 48px; max-width: 1200px; margin: 0 auto; padding: 64px 40px 0; }
+.hero-top { padding: 64px 0 72px; max-width: 560px; }
+.hero-photo-wrap { width: 100%; max-width: 460px; height: 520px; margin-left: auto; border-radius: 18px; overflow: hidden; }
+.hero-photo-wrap img { object-position: center 22%; }
+.nav-logo-img { height: 30px; width: auto; display: block; }
+.footer-logo-img { height: 34px; width: auto; display: block; filter: brightness(0) invert(1); }
+@media (max-width: 768px) {
+  #hero { grid-template-columns: 1fr; gap: 0; padding: 64px 0 0; }
+  .hero-top { padding: 48px 20px 32px; max-width: none; }
+  .hero-photo-wrap { max-width: none; height: 380px; border-radius: 0; margin-left: 0; }
+}
 </style>
 </head>
 <body>
 
 <!-- NAV -->
 <nav id="nav">
-  <a href="#" class="nav-logo"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M3 16.5C6 11 9 8.5 12 8.5C15 8.5 18 11 21 16.5" stroke="#1b2a3b" stroke-width="2" stroke-linecap="round"/><circle cx="3" cy="16.5" r="2.25" fill="#2c5282"/><circle cx="21" cy="16.5" r="2.25" fill="#2c5282"/></svg>OriginBridge</a>
+  <a href="#" class="nav-logo"><img src="ob-logo.png" alt="OriginBridge" class="nav-logo-img"></a>
   <div class="nav-links">
     <a href="#about">Who I Am</a>
     <a href="#process">How It Works</a>
@@ -591,7 +604,7 @@ footer {
 <!-- FOOTER -->
 <footer>
   <div>
-    <div class="footer-logo">OriginBridge</div>
+    <div class="footer-logo"><img src="ob-logo.png" alt="OriginBridge" class="footer-logo-img"></div>
     <div class="footer-tagline">I help good businesses find the right next owner — without the noise.</div>
   </div>
   <div class="footer-right">
