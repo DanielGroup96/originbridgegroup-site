@@ -1,0 +1,11 @@
+{
+const $=i=>document.getElementById(i),A=[
+["My employees","Your crew is why the business works.","A buyer who loses your best people has bought very little. We ask early who keeps the place running and what would make them stay.","Ask us: what will you tell my team, and on what day?"],
+["My name","It may be your family's name on the trucks.","Keeping the name, or phasing it out, is something to settle before a price is final and to put in writing.","Ask us: will the name stay, and for how long?"],
+["My customers","Some of them have your cell number.","A handover usually works best when you introduce the new owner yourself. We plan that with you, customer by customer.","Ask us: how long would you need me around?"],
+["My building","You may own the property too.","It can be sold with the business, or you can keep it and be the landlord. The two choices are taxed differently, so bring your accountant in early.","Ask us: would you lease it from me?"],
+["My retirement","What you keep matters more than the headline price.","Taxes, loans and how the price is paid all change your number. We put the terms in writing so your accountant can check them.","Ask us: how much is paid on closing day?"]];
+const show=i=>{$('ans').innerHTML=`<h3>${A[i][1]}</h3><p>${A[i][2]}</p><p>${A[i][3]}</p>`;[...$('pick').children].forEach((b,j)=>b.setAttribute('aria-pressed',i===j))};
+$('pick').innerHTML=A.map(a=>`<button type="button">${a[0]}</button>`).join('');[...$('pick').children].forEach((b,i)=>b.onclick=()=>show(i));show(0);
+$('steps').innerHTML=[["A call","20 minutes","You tell us about the business. We tell you if it fits."],["NDA and numbers","Your pace","We both sign, then you share three years of financials."],["A written offer","With the reasoning","Price, terms and how we got there, so your advisers can check it."],["Checking details","Before closing","We confirm the numbers, line up financing and settle the contract."],["Handover","As agreed","You're paid at closing as the contract says, and the introductions begin."]].map(s=>`<div><h3>${s[0]}</h3><span>${s[1]}</span><p>${s[2]}</p></div>`).join('');
+}
